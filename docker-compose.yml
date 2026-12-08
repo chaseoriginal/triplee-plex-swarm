@@ -1,7 +1,7 @@
 services:
   plex:
     container_name: triplee-plex-swarm_plex
-    image: lscr.io/linuxserver/plex:1.43.6.11212-fa660d0cd-ls336
+    image: lscr.io/linuxserver/plex:1.43.6.11212-fa660d0cd-ls337
     ports:
     - target: 32400
       published: 32400
